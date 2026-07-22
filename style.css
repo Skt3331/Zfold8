@@ -1,0 +1,213 @@
+/* ===============================
+   Galaxy Campaign Studio
+   style.css
+================================ */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#07132b;
+    background:linear-gradient(135deg,#07132b,#102a56);
+    color:#fff;
+    min-height:100vh;
+}
+
+.container{
+    width:100%;
+    max-width:1400px;
+    margin:auto;
+    padding:30px;
+}
+
+/* ===============================
+   HEADER
+================================ */
+
+header{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.logo{
+    width:180px;
+    margin-bottom:15px;
+}
+
+header h1{
+    font-size:36px;
+    font-weight:700;
+    margin-bottom:10px;
+}
+
+header p{
+    color:#c8d3e7;
+    font-size:16px;
+}
+
+/* ===============================
+   EDITOR
+================================ */
+
+.editor{
+    display:flex;
+    gap:30px;
+    justify-content:center;
+    align-items:flex-start;
+    flex-wrap:wrap;
+}
+
+/* Canvas */
+
+.canvas-area{
+    width:720px;
+    max-width:100%;
+    background:#fff;
+    border-radius:20px;
+    padding:15px;
+    box-shadow:0 20px 40px rgba(0,0,0,.35);
+}
+
+canvas{
+    width:100%;
+    display:block;
+    border-radius:15px;
+    background:#f2f2f2;
+}
+
+/* ===============================
+   CONTROLS
+================================ */
+
+.controls{
+    width:320px;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(12px);
+    border:1px solid rgba(255,255,255,.15);
+    border-radius:20px;
+    padding:25px;
+}
+
+/* Upload Button */
+
+.upload-btn{
+    display:block;
+    width:100%;
+    background:#2189ff;
+    color:#fff;
+    text-align:center;
+    padding:15px;
+    border-radius:12px;
+    cursor:pointer;
+    font-weight:600;
+    margin-bottom:20px;
+    transition:.3s;
+}
+
+.upload-btn:hover{
+    background:#0f6dd9;
+}
+
+/* Buttons */
+
+.buttons{
+    display:flex;
+    gap:10px;
+    margin-bottom:15px;
+}
+
+.buttons button,
+.download{
+    flex:1;
+    border:none;
+    outline:none;
+    cursor:pointer;
+    padding:14px;
+    border-radius:12px;
+    font-size:15px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.buttons button{
+    background:#ffffff;
+    color:#111;
+}
+
+.buttons button:hover{
+    background:#dbe9ff;
+}
+
+/* Download */
+
+.download{
+    width:100%;
+    background:#00b050;
+    color:#fff;
+    margin-top:15px;
+}
+
+.download:hover{
+    background:#0b8d46;
+}
+
+/* ===============================
+   FOOTER
+================================ */
+
+footer{
+    margin-top:40px;
+    text-align:center;
+    color:#bfc8da;
+    font-size:14px;
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+
+@media(max-width:900px){
+
+    .editor{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .controls{
+        width:100%;
+        max-width:500px;
+    }
+
+    header h1{
+        font-size:28px;
+    }
+
+    .container{
+        padding:20px;
+    }
+
+}
+
+@media(max-width:600px){
+
+    .buttons{
+        flex-direction:column;
+    }
+
+    .logo{
+        width:140px;
+    }
+
+    header h1{
+        font-size:24px;
+    }
+
+    header p{
+        font-size:14px;
+    }
+
+}
